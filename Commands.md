@@ -10,7 +10,7 @@ this is actually not the case, until you use **setObj `<obj>`**, to set it!
 ---
 
 ### listObjs
-List all objects in the 'objects/'-Directory
+Lists all objects that are located in the 'objects/'-Directory
 
 ### createObj `[obj]`
 Creates the new object specified in the `[obj]`-parameter, if it not yet exists.
