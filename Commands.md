@@ -5,7 +5,7 @@ This page explains every command, and it's parameters
 
 ### Attention:
 Though many commands (except **setObj**) *seem* to take `[obj]` as an optional parameter,
-this is actually not the case, until you use **setObj `<obj>`**, to set it!
+this is actually not the case, until you use **setObj `<obj>`** to set it!
 
 ---
 
